@@ -1,7 +1,7 @@
 export const videos = [
-  "https://samplelib.com/lib/preview/mp4/sample-5s.mp4",
-  "https://samplelib.com/lib/preview/mp4/sample-10s.mp4",
-  "https://samplelib.com/lib/preview/mp4/sample-15s.mp4",
-  "https://samplelib.com/lib/preview/mp4/sample-20s.mp4",
-  "https://samplelib.com/lib/preview/mp4/sample-30s.mp4",
+  "https://itap-production-uploads.s3.amazonaws.com/2025/09/TEST.mp4",
+  "https://itap-production-uploads.s3.amazonaws.com/2025/09/EP-1.mp4",
+  "https://itap-production-uploads.s3.amazonaws.com/2025/09/EP-2.mp4",
+  "https://itap-production-uploads.s3.amazonaws.com/2025/09/EP-3.mp4",
+  "https://itap-production-uploads.s3.amazonaws.com/2025/09/EP-4.mp4",
 ];
